@@ -8849,7 +8849,7 @@
     "link": "https://hoydia.com.ar/hoy-cordoba/vuelve-el-festival-mercado-53-ahora-con-sede-en-unquillo/",
     "description": "Vuelve el Festival Mercado 53, ahora con sede en Unquillo | 25 de octubre de 2026 Hoy Día Córdoba",
     "pub_date": "25/10/2026",
-    "pub_date_raw": "2026-10-25T20:11:36",
+    "pub_date_raw": "2026-10-25T20:11:51",
     "image": "/img/f8eddd4051f7c2f7.jpg",
     "source_name": "Hoy Día Córdoba",
     "source_type": "google_news",
@@ -9497,5 +9497,18 @@
     "video_id": null,
     "slug": "paisajes-cordobeses-muestra-del-fotoclub-cordoba-en-unquillo",
     "image_original": "https://unquillo.gov.ar/wp-content/uploads/2026/12/Portada-Paisajes-1024x576.png"
+  },
+  "bomberos-de-unquillo-pedimos-3-millones-para-poder-sostener-el-cuartel": {
+    "title": "Bomberos de Unquillo: “Pedimos $3 millones para poder sostener el cuartel”",
+    "link": "https://nexofm.com.ar/bomberos-de-unquillo-pedimos-3-millones-para-poder-sostener-el-cuartel/",
+    "description": "Reciben $1 millón mensual del municipio y reclaman triplicar el aporte. Buscan que el financiamiento quede establecido por ordenanza. La entrada Bomberos de Unquillo: “Pedimos $3 millones para poder sostener el cuartel” se publicó primero en NEXO FM.",
+    "pub_date": "04/12/2026",
+    "pub_date_raw": "2026-12-04T16:40:22",
+    "image": "/img/6f3f21d2a5926d03.jpg",
+    "source_name": "Nexo FM",
+    "source_type": "rss",
+    "video_id": null,
+    "slug": "bomberos-de-unquillo-pedimos-3-millones-para-poder-sostener-el-cuartel",
+    "image_original": "https://nexofm.com.ar/wp-content/uploads/2026/02/bomberos-unq.png"
   }
 }
