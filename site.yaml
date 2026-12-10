@@ -28,10 +28,11 @@ ads:
   # de un item de la lista de abajo. Comentado = sin publicidad interna.
   # article_ad: "La nueva app"
   items:
-    - name: "Clases de Ajedrez - Raiz de Tres"
-      horizontal: "/pub/AJ26-900x90.mp4"
-      vertical: "/pub/AJ26-400x680.mp4"
-      url: "https://raizdetres.com.ar/cursos/l/AJ26/"
+    # Desactivada 2026-12-10: el curso de ajedrez ya no se dicta.
+    # - name: "Clases de Ajedrez - Raiz de Tres"
+    #   horizontal: "/pub/AJ26-900x90.mp4"
+    #   vertical: "/pub/AJ26-400x680.mp4"
+    #   url: "https://raizdetres.com.ar/cursos/l/AJ26/"
     - name: "La nueva app"
       horizontal: "/pub/la-nueva-app-horiz.mp4"
       vertical: "/pub/la-nueva-app-400x680.mp4"
