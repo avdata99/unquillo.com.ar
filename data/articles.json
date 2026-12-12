@@ -1432,7 +1432,7 @@
     "source_type": "google_news",
     "video_id": null,
     "slug": "ohana-la-banda-folclorica-de-unquillo-que-la-rompe-y-cuenta-con-un-padrino-muy-especial-kike-teruel",
-    "link_intentos": 2
+    "link_intentos": 3
   },
   "unquillo-este-domingo-se-realizara-la-caminata-sendero-de-los-sentidos": {
     "title": "Unquillo: este domingo se realizará la caminata “Sendero de los sentidos”",
@@ -9601,5 +9601,18 @@
     "video_id": null,
     "slug": "cortes-de-luz-programados-para-este-jueves-en-cordoba-unquillo-rio-ceballos-y-villa-carlos-paz-canal",
     "image_original": "https://canalc.com.ar/wp-content/uploads/2024/09/Epec-2023-4.jpeg"
+  },
+  "unquillo-encienden-el-arbol-navideno-en-el-paseo-del-centro-cordoba-interior-informa": {
+    "title": "Unquillo: Encienden el árbol navideño en el Paseo del Centro | - Córdoba Interior Informa",
+    "link": "https://cordobainteriorinforma.com/2026/12/11/unquillo-encienden-el-arbol-navideno-en-el-paseo-del-centro/",
+    "description": "Unquillo: Encienden el árbol navideño en el Paseo del Centro | Córdoba Interior Informa",
+    "pub_date": "11/12/2026",
+    "pub_date_raw": "2026-12-11T10:45:00",
+    "image": "/img/3b2845dda4a1f0e2.jpg",
+    "source_name": "Córdoba Interior Informa",
+    "source_type": "google_news",
+    "video_id": null,
+    "slug": "unquillo-encienden-el-arbol-navideno-en-el-paseo-del-centro-cordoba-interior-informa",
+    "image_original": "https://img.cordobainteriorinforma.com/2026/12/encendido.jpg"
   }
 }
