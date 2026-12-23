@@ -1908,16 +1908,16 @@
   },
   "schiaretti-superviso-el-final-de-obra-en-dos-barrios-de-unquillo-nova-cordoba": {
     "title": "Schiaretti supervisó el final de obra en dos barrios de Unquillo - NOVA Córdoba",
-    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE94Z0RUSm5senBjUU12a0t4Y3lic1ZtWnhrZDZHY3Zwek5WZzVlN0ZuMUtZd2dUNWJYczJUSldGLTRGdWJVQUFiaFJXMEprREJ6bVo5cE9KaWpLcFNTcXVTR2RTUm5kLW0yT08xQUF5RHprd1BibzNZc1BsR3psQQ?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1kQl8wYmlsVzlFRTFsMVpRcWdZSkU2RkdmYUR0OHB0SnFRLWs3YkE5VVR3SDI2ZFJDNkMxdjNwa1pvQUZwdWdEQUFhdmNGcEdsV3FIdWdfd25LNGFYQWJPR1RVeHNVWVFEYXE5ZUl6Q20zOGRQdGJOWllsTUZyQTQ?oc=5",
     "description": "Schiaretti supervisó el final de obra en dos barrios de Unquillo NOVA Córdoba",
-    "pub_date": "08/10/2026",
-    "pub_date_raw": "2026-10-08T14:54:32",
+    "pub_date": "22/12/2026",
+    "pub_date_raw": "2026-12-22T13:40:32",
     "image": null,
     "source_name": "NOVA Córdoba",
     "source_type": "google_news",
     "video_id": null,
     "slug": "schiaretti-superviso-el-final-de-obra-en-dos-barrios-de-unquillo-nova-cordoba",
-    "link_intentos": 3
+    "link_intentos": 1
   },
   "comienzan-los-talleres-de-la-escuela-municipal-de-artes-de-carnaval-2026": {
     "title": "COMIENZAN LOS TALLERES DE LA ESCUELA MUNICIPAL DE ARTES DE CARNAVAL 2026",
@@ -9731,5 +9731,31 @@
     "video_id": null,
     "slug": "le-entraron-a-robar-al-local-y-le-llevaron-hasta-la-cortadora-de-fiambre-el-indignante-video-eldoce",
     "image_original": "https://eldoce.tv/resizer/v2/los-ladrones-en-pleno-acto-en-unquillo-NETWEHPA5RCUBPXUXWZ4CYROA4.jpg?auth=ce58e4ec64bc6bd214c30feb90048bb5f903be9bf1a4ea2c5b0f009ab8724820&amp;width=1023"
+  },
+  "cordoba-robaron-hasta-una-cortadora-de-fiambre-en-unquillo-y-las-camaras-captaron-sus-rostros-diario": {
+    "title": "Córdoba: robaron hasta una cortadora de fiambre en Unquillo y las cámaras captaron sus rostros. - Diario Chilecito",
+    "link": "https://diariochilecito.com/cordoba-robaron-hasta-una-cortadora-de-fiambre-en-unquillo-y-las-camaras-captaron-sus-rostros/",
+    "description": "Córdoba: robaron hasta una cortadora de fiambre en Unquillo y las cámaras captaron sus rostros. Diario Chilecito",
+    "pub_date": "23/12/2026",
+    "pub_date_raw": "2026-12-23T13:29:51",
+    "image": "/img/1a7b35b0a81f4a8a.jpg",
+    "source_name": "Diario Chilecito",
+    "source_type": "google_news",
+    "video_id": null,
+    "slug": "cordoba-robaron-hasta-una-cortadora-de-fiambre-en-unquillo-y-las-camaras-captaron-sus-rostros-diario",
+    "image_original": "https://diariochilecito.com/wp-content/uploads/2026/12/c-rdoba-robaron-hasta-una-cortadora-de-fiambre-en-unquillo-y-las-c-maras-captaron-sus-rostros-1798032544.webp"
+  },
+  "una-nueva-ciudad-dentro-de-la-ciudad": {
+    "title": "Una nueva ciudad dentro de la ciudad",
+    "link": "https://nexofm.com.ar/una-nueva-ciudad-dentro-de-la-ciudad/",
+    "description": "El predio del ex frigorífico Estancias del Sur, sobre la E-53, dará lugar a un desarrollo de 300 hectáreas con viviendas, comercios, espacios verdes, un club y un colegio. La entrada Una nueva ciudad dentro de la ciudad se publicó primero en NEXO FM.",
+    "pub_date": "23/12/2026",
+    "pub_date_raw": "2026-12-23T15:19:25",
+    "image": "/img/67f681e1bc0de661.jpg",
+    "source_name": "Nexo FM",
+    "source_type": "rss",
+    "video_id": null,
+    "slug": "una-nueva-ciudad-dentro-de-la-ciudad",
+    "image_original": "https://nexofm.com.ar/wp-content/uploads/2026/12/Ex-frigorifico-estancias-dlesur-unquillo-urbanizacion-III-1024x410-1.jpg"
   }
 }
